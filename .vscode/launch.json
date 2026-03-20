@@ -1,0 +1,35 @@
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "anagramsimple",
+      "request": "launch",
+      "mainClass": "anagramsimple",
+      "projectName": "JAVA basics_447e4735"
+    },
+    {
+      "type": "java",
+      "name": "staticvariablemethod",
+      "request": "launch",
+      "mainClass": "staticvariablemethod",
+      "projectName": "JAVA basics_447e4735"
+    },
+    {
+      "type": "java",
+      "name": "string",
+      "request": "launch",
+      "mainClass": "string",
+      "projectName": "JAVA basics_b7b48084"
+    },
+    {
+      "type": "java",
+      "name": "Current File",
+      "request": "launch",
+      "mainClass": "${file}"
+    }
+  ]
+}
