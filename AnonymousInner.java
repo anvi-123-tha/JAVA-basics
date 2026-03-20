@@ -7,7 +7,7 @@ class mobile{
 public class AnonymousInner {
   public static void main(String[] args) {
       mobile obj=new mobile()
-  { 
+  { //Anonymous inner class 
     @Override
     public void samsung(){
       System.out.println("foldable");
